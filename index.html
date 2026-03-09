@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QuantumLearn Physics | Online Physics Teaching</title>
+    <meta
+      name="description"
+      content="Modern online physics teaching: live classes, interactive simulations, exam prep, and personalized mentoring for high school and university students."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="theme-dark">
+    <header class="header" id="top">
+      <div class="container header-inner">
+        <div class="logo">
+          <span class="logo-mark">φ</span>
+          <span class="logo-text">QuantumLearn</span>
+        </div>
+        <nav class="nav" id="mainNav">
+          <a href="#courses">Courses</a>
+          <a href="#features">Why Us</a>
+          <a href="#live-demos">Demos</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contact" class="nav-cta">Get Started</a>
+        </nav>
+        <button class="icon-button theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <span class="icon-sun">☀</span>
+          <span class="icon-moon">🌙</span>
+        </button>
+        <button class="icon-button nav-toggle" id="navToggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-text">
+            <p class="eyebrow">Online Physics Teaching</p>
+            <h1>Master physics with live, interactive lessons.</h1>
+            <p class="subtitle">
+              From high school fundamentals to advanced university topics. Learn with clear
+              explanations, real-time problem solving, and interactive simulations.
+            </p>
+            <div class="hero-actions">
+              <a href="#contact" class="btn btn-primary">Book a free trial</a>
+              <a href="#courses" class="btn btn-ghost">Browse courses</a>
+            </div>
+            <div class="hero-meta">
+              <div>
+                <span class="meta-label">4.9/5 rating</span>
+                <span class="meta-value">2,000+ students</span>
+              </div>
+              <div>
+                <span class="meta-label">Personalized roadmaps</span>
+                <span class="meta-value">Exam-focused & conceptual</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-panel">
+            <div class="hero-card">
+              <div class="hero-equation">
+                <span class="eq-label">Today’s focus</span>
+                <span class="eq-main">F = ma</span>
+                <span class="eq-sub">From intuition to derivation</span>
+              </div>
+              <div class="hero-session">
+                <div class="session-row">
+                  <span>Upcoming live session</span>
+                  <span class="pill pill-live">LIVE</span>
+                </div>
+                <p class="session-title">Rotational Dynamics Bootcamp</p>
+                <p class="session-meta">Today · 7:00 – 8:30 PM</p>
+                <div class="session-stats">
+                  <span>Max 10 students</span>
+                  <span>Hands-on problems</span>
+                </div>
+                <button class="btn btn-secondary" data-open-modal="trialModal">
+                  Reserve my spot
+                </button>
+              </div>
+              <div class="hero-footer">
+                <span>Concept clarity • Exam strategy • Confidence</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Courses -->
+      <section class="section" id="courses">
+        <div class="container">
+          <div class="section-header">
+            <h2>Structured courses for every level.</h2>
+            <p>
+              Choose a track that matches your goals. Every course includes weekly live sessions,
+              problem sets, and doubt-clearing support.
+            </p>
+          </div>
+
+          <div class="course-filters" id="courseFilters">
+            <button class="chip chip-active" data-filter="all">All</button>
+            <button class="chip" data-filter="high-school">High School</button>
+            <button class="chip" data-filter="entrance">Entrance Exams</button>
+            <button class="chip" data-filter="university">University</button>
+            <button class="chip" data-filter="foundations">Fundamentals</button>
+          </div>
+
+          <div class="grid courses-grid" id="coursesGrid">
+            <article class="card course-card" data-category="high-school foundations">
+              <h3>Physics Foundations (Grades 8–10)</h3>
+              <p>
+                Build rock-solid intuition for motion, forces, energy, sound, and basic electricity
+                with visual explanations and interactive experiments.
+              </p>
+              <ul class="course-points">
+                <li>2 live classes / week</li>
+                <li>Concept maps & recap notes</li>
+                <li>Weekly practice sheets</li>
+              </ul>
+              <div class="course-footer">
+                <span class="tag">High School</span>
+                <span class="tag tag-outline">Max 12 students</span>
+              </div>
+            </article>
+
+            <article class="card course-card" data-category="entrance">
+              <h3>Exam Accelerator (JEE / NEET / A-level)</h3>
+              <p>
+                Targeted, problem-intensive sessions that link every formula to first principles,
+                so you can solve even unfamiliar questions with confidence.
+              </p>
+              <ul class="course-points">
+                <li>3 live classes / week</li>
+                <li>Topic-wise test series</li>
+                <li>Doubt-solving forum</li>
+              </ul>
+              <div class="course-footer">
+                <span class="tag">Entrance Exams</span>
+                <span class="tag tag-outline">Mentor check-ins</span>
+              </div>
+            </article>
+
+            <article class="card course-card" data-category="university">
+              <h3>University Mechanics & EM</h3>
+              <p>
+                A deep dive into calculus-based mechanics, electromagnetism, and problem-solving
+                techniques used in top university physics courses.
+              </p>
+              <ul class="course-points">
+                <li>Weekly tutorial + office hours</li>
+                <li>LaTeX solution walkthroughs</li>
+                <li>Exam-style mock papers</li>
+              </ul>
+              <div class="course-footer">
+                <span class="tag">University</span>
+                <span class="tag tag-outline">Small cohorts</span>
+              </div>
+            </article>
+
+            <article class="card course-card" data-category="foundations">
+              <h3>Math for Physics: Vectors & Calculus</h3>
+              <p>
+                Close the math gap. Learn the exact vector and calculus tools you need to feel at
+                home in any physics classroom.
+              </p>
+              <ul class="course-points">
+                <li>Concept-first, symbol-second</li>
+                <li>Visual explanations of derivatives</li>
+                <li>Practice from basics to applications</li>
+              </ul>
+              <div class="course-footer">
+                <span class="tag">Foundations</span>
+                <span class="tag tag-outline">Self-paced + live</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features / Why Us -->
+      <section class="section section-alt" id="features">
+        <div class="container">
+          <div class="section-header">
+            <h2>Designed for true understanding, not memorization.</h2>
+            <p>
+              We combine clear visuals, live interaction, and structured practice to make physics
+              feel logical and intuitive.
+            </p>
+          </div>
+          <div class="grid features-grid">
+            <article class="card feature-card">
+              <h3>Live, two-way teaching</h3>
+              <p>
+                Ask questions at any time, work through problems together on a shared whiteboard,
+                and get feedback tailored to your level.
+              </p>
+            </article>
+            <article class="card feature-card">
+              <h3>Interactive visualizations</h3>
+              <p>
+                See forces, fields, and waves come alive with browser-based simulations and
+                real-time graphs that react to your input.
+              </p>
+            </article>
+            <article class="card feature-card">
+              <h3>Concept-first notes</h3>
+              <p>
+                Every session comes with minimal, beautiful notes that highlight concepts and
+                reasoning, not just formulas.
+              </p>
+            </article>
+            <article class="card feature-card">
+              <h3>Personalized paths</h3>
+              <p>
+                We analyze your goals and diagnostic test to build a custom weekly plan that fits
+                your exams and schedule.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Demos (simple in-browser demos) -->
+      <section class="section" id="live-demos">
+        <div class="container">
+          <div class="section-header">
+            <h2>Play with physics in your browser.</h2>
+            <p>
+              Adjust sliders and immediately see how the physics responds. These simple demos mirror
+              what we use in live classes.
+            </p>
+          </div>
+
+          <div class="grid demos-grid">
+            <!-- Projectile motion demo -->
+            <article class="card demo-card">
+              <header class="demo-header">
+                <h3>Projectile Motion Explorer</h3>
+                <p>Change the launch angle and speed, and watch the trajectory update.</p>
+              </header>
+              <div class="demo-controls">
+                <label>
+                  Launch speed (m/s)
+                  <input
+                    type="range"
+                    id="projSpeed"
+                    min="5"
+                    max="40"
+                    value="20"
+                  />
+                  <span id="projSpeedValue">20</span>
+                </label>
+                <label>
+                  Launch angle (°)
+                  <input
+                    type="range"
+                    id="projAngle"
+                    min="10"
+                    max="80"
+                    value="45"
+                  />
+                  <span id="projAngleValue">45</span>
+                </label>
+              </div>
+              <canvas id="projCanvas" width="320" height="200" class="demo-canvas">
+                Your browser does not support canvas.
+              </canvas>
+              <p class="demo-caption">
+                We ignore air resistance here to focus on core ideas. In class, we discuss when
+                that approximation breaks down.
+              </p>
+            </article>
+
+            <!-- Simple harmonic motion demo -->
+            <article class="card demo-card">
+              <header class="demo-header">
+                <h3>Simple Harmonic Motion (Spring)</h3>
+                <p>Drag the mass and watch it oscillate with a smooth, damped motion.</p>
+              </header>
+              <div class="demo-controls">
+                <label>
+                  Spring stiffness
+                  <input
+                    type="range"
+                    id="shmStiffness"
+                    min="1"
+                    max="10"
+                    value="5"
+                  />
+                  <span id="shmStiffnessValue">5</span>
+                </label>
+              </div>
+              <canvas id="shmCanvas" width="320" height="200" class="demo-canvas">
+                Your browser does not support canvas.
+              </canvas>
+              <p class="demo-caption">
+                This is a simplified model, but it builds the intuition behind waves, AC circuits,
+                and even quantum systems.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section class="section section-alt" id="testimonials">
+        <div class="container">
+          <div class="section-header">
+            <h2>Students who used to fear physics now enjoy it.</h2>
+            <p>Here’s what some of them have to say.</p>
+          </div>
+
+          <div class="testimonial-slider" id="testimonialSlider">
+            <article class="card testimonial-card active">
+              <p class="testimonial-quote">
+                “I went from barely passing to scoring above 90% in physics. The way concepts are
+                connected made everything finally click.”
+              </p>
+              <p class="testimonial-name">— Ananya, Grade 11 (JEE Aspirant)</p>
+            </article>
+            <article class="card testimonial-card">
+              <p class="testimonial-quote">
+                “The live problem-solving sessions feel like a small study group where you’re never
+                afraid to ask questions.”
+              </p>
+              <p class="testimonial-name">— Omar, First-year Engineering</p>
+            </article>
+            <article class="card testimonial-card">
+              <p class="testimonial-quote">
+                “My daughter started saying physics is ‘fun’ after years of frustration. The visual
+                explanations are a game changer.”
+              </p>
+              <p class="testimonial-name">— Priya, Parent</p>
+            </article>
+            <div class="testimonial-dots" id="testimonialDots"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing -->
+      <section class="section" id="pricing">
+        <div class="container">
+          <div class="section-header">
+            <h2>Simple, transparent pricing.</h2>
+            <p>Start with a free trial session. Upgrade only when you’re confident it’s a fit.</p>
+          </div>
+
+          <div class="grid pricing-grid">
+            <article class="card pricing-card">
+              <h3>Starter</h3>
+              <p class="pricing-price">$39<span>/month</span></p>
+              <p class="pricing-subtitle">For early-grade and casual learners.</p>
+              <ul class="pricing-points">
+                <li>1 live class / week</li>
+                <li>Access to notes & practice</li>
+                <li>Email support for doubts</li>
+              </ul>
+              <button class="btn btn-outline" data-open-modal="trialModal">
+                Start with free session
+              </button>
+            </article>
+
+            <article class="card pricing-card pricing-card-featured">
+              <div class="badge">Most popular</div>
+              <h3>Intensive</h3>
+              <p class="pricing-price">$89<span>/month</span></p>
+              <p class="pricing-subtitle">Ideal for board + entrance prep.</p>
+              <ul class="pricing-points">
+                <li>3 live classes / week</li>
+                <li>Weekly tests & analytics</li>
+                <li>Private doubt-clearing sessions</li>
+              </ul>
+              <button class="btn btn-primary" data-open-modal="trialModal">
+                Book my seat
+              </button>
+            </article>
+
+            <article class="card pricing-card">
+              <h3>1:1 Mentoring</h3>
+              <p class="pricing-price">Custom</p>
+              <p class="pricing-subtitle">For students who want fully tailored support.</p>
+              <ul class="pricing-points">
+                <li>Dedicated mentor</li>
+                <li>Flexible schedule</li>
+                <li>Custom weekly plan</li>
+              </ul>
+              <button class="btn btn-outline" data-open-modal="contactModal">
+                Talk to us
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section section-alt" id="faq">
+        <div class="container">
+          <div class="section-header">
+            <h2>Frequently asked questions.</h2>
+            <p>Still curious? You can always reach out directly.</p>
+          </div>
+          <div class="faq-list" id="faqList">
+            <article class="faq-item">
+              <button class="faq-question">
+                <span>Are sessions live or pre-recorded?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                All core sessions are live and interactive. We also share recordings and concise
+                recap videos so you can revise at your own pace.
+              </div>
+            </article>
+            <article class="faq-item">
+              <button class="faq-question">
+                <span>What tools do I need?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                A stable internet connection, a laptop or tablet, and a quiet space. We run in any
+                modern browser and require no special hardware.
+              </div>
+            </article>
+            <article class="faq-item">
+              <button class="faq-question">
+                <span>Can I switch courses later?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                Yes. During your trial, we’ll recommend the best track. If your goals change, we
+                help you smoothly transition to a better-fit course.
+              </div>
+            </article>
+            <article class="faq-item">
+              <button class="faq-question">
+                <span>Do you offer homework help?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                We don’t solve assignments for you, but we’ll guide you through similar problems and
+                the thinking patterns needed to solve them yourself.
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact / CTA -->
+      <section class="section" id="contact">
+        <div class="container contact-grid">
+          <div>
+            <h2>Tell us about your goals.</h2>
+            <p>
+              Share a few details and we’ll suggest the perfect starting point — plus a free trial
+              session.
+            </p>
+            <ul class="contact-points">
+              <li>Personalized course recommendation</li>
+              <li>No spam, ever</li>
+              <li>Response within 24 hours</li>
+            </ul>
+          </div>
+          <form class="card contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <label>
+                Student name
+                <input type="text" name="name" required placeholder="e.g. Sara Khan" />
+              </label>
+            </div>
+            <div class="form-row">
+              <label>
+                Email
+                <input type="email" name="email" required placeholder="you@example.com" />
+              </label>
+            </div>
+            <div class="form-row">
+              <label>
+                Current level
+                <select name="level" required>
+                  <option value="">Select an option</option>
+                  <option>Middle school (Grades 8–10)</option>
+                  <option>High school / Pre-university</option>
+                  <option>Entrance exam prep</option>
+                  <option>University</option>
+                  <option>Adult learner</option>
+                </select>
+              </label>
+            </div>
+            <div class="form-row">
+              <label>
+                Main goal
+                <textarea
+                  name="goal"
+                  rows="3"
+                  placeholder="Tell us about your exams, struggles, or dream university."
+                ></textarea>
+              </label>
+            </div>
+            <div class="form-row form-row-inline">
+              <label class="checkbox">
+                <input type="checkbox" name="newsletter" />
+                <span>Keep me updated about new bootcamps.</span>
+              </label>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Submit & request trial</button>
+            <p class="form-status" id="formStatus" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-left">
+          <div class="logo">
+            <span class="logo-mark">φ</span>
+            <span class="logo-text">QuantumLearn</span>
+          </div>
+          <p class="footer-text">
+            Helping students around the world truly understand physics — not just memorize it.
+          </p>
+        </div>
+        <div class="footer-links">
+          <a href="#top">Back to top</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <p class="footer-copy">© <span id="year"></span> QuantumLearn Physics. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Trial Modal -->
+    <div class="modal" id="trialModal" aria-hidden="true">
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="trialTitle">
+        <button class="icon-button modal-close" data-close-modal aria-label="Close">
+          ×
+        </button>
+        <h2 id="trialTitle">Book a free trial session</h2>
+        <p>
+          Share a few details and we’ll email you available time slots and a meeting link for your
+          trial session.
+        </p>
+        <form class="modal-form" id="trialForm" novalidate>
+          <label>
+            Name
+            <input type="text" name="trialName" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="trialEmail" required />
+          </label>
+          <label>
+            Time zone
+            <input type="text" name="trialTimezone" placeholder="e.g. GMT+5:30, EST" />
+          </label>
+          <button type="submit" class="btn btn-primary btn-full">Request my trial</button>
+          <p class="form-status" id="trialStatus" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+
+    <!-- Contact Modal for custom mentoring -->
+    <div class="modal" id="contactModal" aria-hidden="true">
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+        <button class="icon-button modal-close" data-close-modal aria-label="Close">
+          ×
+        </button>
+        <h2 id="contactTitle">Talk to us about 1:1 mentoring</h2>
+        <p>
+          Tell us about your goals and availability. We’ll follow up with a tailored proposal and
+          schedule.
+        </p>
+        <form class="modal-form" id="mentoringForm" novalidate>
+          <label>
+            Name
+            <input type="text" name="mentorName" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="mentorEmail" required />
+          </label>
+          <label>
+            Briefly describe your goals
+            <textarea name="mentorGoals" rows="3"></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary btn-full">Send request</button>
+          <p class="form-status" id="mentorStatus" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
